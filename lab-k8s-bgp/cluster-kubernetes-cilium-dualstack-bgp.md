@@ -407,16 +407,12 @@ set protocols bgp neighbor 172.16.200.21 address-family ipv4-unicast
 set protocols bgp neighbor 172.16.200.21 remote-as '64513'
 set protocols bgp neighbor 172.16.200.22 address-family ipv4-unicast
 set protocols bgp neighbor 172.16.200.22 remote-as '64513'
-set protocols bgp neighbor 172.16.200.23 address-family ipv4-unicast
-set protocols bgp neighbor 172.16.200.23 remote-as '64513'
 set protocols bgp neighbor fd00:172:16:200::11 address-family ipv6-unicast
 set protocols bgp neighbor fd00:172:16:200::11 remote-as '64513'
 set protocols bgp neighbor fd00:172:16:200::21 address-family ipv6-unicast
 set protocols bgp neighbor fd00:172:16:200::21 remote-as '64513'
 set protocols bgp neighbor fd00:172:16:200::22 address-family ipv6-unicast
 set protocols bgp neighbor fd00:172:16:200::22 remote-as '64513'
-set protocols bgp neighbor fd00:172:16:200::23 address-family ipv6-unicast
-set protocols bgp neighbor fd00:172:16:200::23 remote-as '64513'
 set protocols bgp parameters bestpath as-path multipath-relax
 set protocols bgp system-as '64512'
 set service ndp-proxy interface eth0 prefix 2804:14d:3280:4043::eeee:0/124
@@ -982,7 +978,7 @@ watch kubectl get applications -n argocd
 argocd app list -n argocd
 ```
 
-### Passo 3: Aplicar root-infra.yaml
+### Passo 3: Aplicar root-apps.yaml
 Após a infra estar `Healthy/Synced`, sincronize as aplicações:
 
 ```bash

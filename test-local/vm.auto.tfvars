@@ -1,6 +1,6 @@
 # vm.auto.tfvars:
 vms = {
-  # Servidor kubernetes control-plane
+  # teste
   "ubuntu-teste" = {
     os_type        = "linux"
     vcpus          = 3

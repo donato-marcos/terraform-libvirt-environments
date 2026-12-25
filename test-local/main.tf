@@ -1,5 +1,5 @@
 module "orchestration" {
-  source = "git::https://github.com/donato-marcos/terraform-libvirt-orchestration.git?ref=v1.0.0"
+  source = "git::https://github.com/donato-marcos/terraform-libvirt-orchestration.git?ref=v1.1.0"
 
   # Dados de infraestrutura
   networks = var.networks
